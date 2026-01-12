@@ -19,5 +19,8 @@ public class userController {
          return user;
     }
 
-    
+    @PostMapping("/userlogin")
+    public String login(@RequestBody User user){
+        return userService.verify(user);
+    }
 }
